@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Luxe Beauty",
+  "description": "Premium beauty salon offering hair, skincare, makeup, and wellness services",
+  "url": "https://yourdomain.com",
+  "telephone": "+1 (234) 567-8900",
+  "image": "https://yourdomain.com/og-image.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Beauty Street",
+    "addressLocality": "Your City",
+    "addressRegion": "ST",
+    "postalCode": "12345",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.facebook.com/yourpage",
+    "https://www.instagram.com/yourprofile",
+    "https://www.google.com/maps/place/yourbusiness"
+  ],
+  "priceRange": "$$",
+  "areaServed": {
+    "@type": "City",
+    "name": "Your City"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "10:00",
+      "closes": "20:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday"],
+      "opens": "11:00",
+      "closes": "18:00"
+    }
+  ]
+}
